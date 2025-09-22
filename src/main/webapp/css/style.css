@@ -1,0 +1,30 @@
+/* Fundo animado azul escuro */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  /* gradiente preto-azulado */
+  background: linear-gradient(-45deg, #000814, #001d3d, #003566, #001d3d);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #fff; /* textos padrão brancos */
+}
+
+/* Animação do gradiente */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Opcional: deixar os cards translúcidos para ver o fundo */
+.card {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+}
